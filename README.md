@@ -66,14 +66,6 @@ The app stores its remembered settings in:
 ~/.trueframe/settings.json
 ```
 
-## Before publishing a release
-
-- Test a clean install from `requirements.txt` and launch the app on each operating system you claim to support. Record the OS and Python versions tested in the release notes.
-- Try representative PAL and NTSC conversions, including audio and subtitle handling, and confirm the output plays as expected.
-- This project currently has no automated test suite or packaging workflow. No prebuilt application binaries are included; add and test a separate packaging process before publishing binaries.
-- `requirements.txt` specifies minimum versions, not a fully locked environment. For reproducible builds, record and maintain a lock file or constraints file from a tested environment.
-- Keep downloaded FFmpeg files and local build output out of source uploads; the root `ffmpeg/`, `build/`, and `dist/` folders are ignored by Git.
-
 ## Notes
 
 - **PAL speed-up:** 25 fps film-sourced video plays 4.17% fast. Slowing to 23.976 restores the original speed; pick 24 fps if the source was a true 24 fps film transfer.
